@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: lidar
+    schema: main
+    tables:
+      - name: bronze_lidar_points

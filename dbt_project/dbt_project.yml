@@ -1,0 +1,20 @@
+name: lidar_processing
+version: 1.0.0
+config-version: 2
+
+profile: lidar_processing
+
+model-paths:
+  - models
+
+target-path: target
+clean-targets:
+  - target
+  - dbt_packages
+
+models:
+  lidar_processing:
+    silver:
+      +materialized: table
+    gold:
+      +materialized: table
