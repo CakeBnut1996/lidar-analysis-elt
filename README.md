@@ -12,7 +12,7 @@ Compute/Storage: MotherDuck & DuckDB (Serverless Spatial SQL)
 
 Transformation: dbt (Modeling the Silver/Gold layers)
 
-Environment: uv (Package management) & Kubernetes (Deployment)
+Environment: uv (Package management)
 
 Data Source: Argoverse 2 (AWS S3 Public Bucket)
 
@@ -20,9 +20,7 @@ Data Source: Argoverse 2 (AWS S3 Public Bucket)
 ```
 StructurePlaintextav-gis-integrator/
 ├── pyproject.toml             # uv dependencies
-├── docker/
-│   └── Dockerfile             # For K8s deployment
-├── dagster_project/           # Dagster code (Orchestration)
+├── dagster_project/           # Dagster Orchestration
 ```
 # LiDAR Processing Pipeline (Argoverse 2)
 
@@ -37,7 +35,6 @@ This repo contains a practical DE-focused medallion pipeline that samples Argove
 - Orchestration: Dagster assets in `dagster_pipelines/`
 - Transform modeling: dbt (DuckDB adapter) in `dbt_project/`
 - Dashboard: Streamlit app in `dashboards/streamlit_app.py`
-- Optional BI-doc app path: Evidence starter in `evidence/`
 
 ## Project Layout
 
@@ -62,8 +59,6 @@ This repo contains a practical DE-focused medallion pipeline that samples Argove
 │       └── gold/fct_roadway_clearance.sql
 ├── dashboards/
 │   └── streamlit_app.py
-├── evidence/
-│   └── queries/roadway_clearance.sql
 └── outputs/                          # generated parquet/csv (after run)
 ```
 
